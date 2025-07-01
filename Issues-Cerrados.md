@@ -1,5 +1,72 @@
 # Issues Cerrados - Servicio Core
 
+## #31: feat(release): release 1.1.0
+**Creado:** 2025-07-01T22:31:25+00:00
+**Cerrado:** 2025-07-01T22:31:54+00:00
+
+**Milestone:** Emisión de Comprobantes Electrónicos
+
+**Labels:** documentation, feature
+
+## Descripción
+Este Pull Request actualiza la versión del proyecto a `1.1.0` y realiza mejoras en la generación de PDFs.
+
+## Cambios Realizados
+- [x] Actualización de la versión del proyecto a `1.1.0` en `pom.xml`.
+- [x] Actualización del `CHANGELOG.md` con las nuevas características de la versión `1.1.0`.
+- [x] Refactorización en `FacturaPdfService.java` para ajustar la estructura de la tabla en la generación de PDFs, eliminando la columna "Código" y modificando el número de columnas de 5 a 4.
+
+## Impacto Potencial
+- [ ] La actualización de la versión es un cambio estándar.
+- [ ] Los cambios en la generación de PDF afectan directamente el formato de las facturas generadas. Se recomienda una revisión visual de los PDFs.
+
+## Verificación
+1.  Asegúrate de tener la rama `30-release-110-and-pdf-generation-improvements` localmente.
+2.  Compila y ejecuta la aplicación.
+3.  Genera una factura en PDF y verifica que la tabla de artículos tenga 4 columnas y que la columna "Código" ya no esté presente.
+
+## Notas Adicionales
+Closes #30
+
+
+---
+
+## #30: Release 1.1.0 and PDF Generation Improvements
+**Creado:** 2025-07-01T22:27:27+00:00
+**Cerrado:** 2025-07-01T22:31:55+00:00
+
+**Milestone:** Migración de reportes
+
+**Labels:** documentation, feature
+
+Se ha realizado una actualización de la versión del proyecto a `1.1.0`.
+
+**Detalles de los cambios:**
+
+*   **Actualización de Versión:**
+    *   El archivo `pom.xml` ha sido actualizado de la versión `0.0.1-SNAPSHOT` a `1.1.0`.
+    *   El archivo `CHANGELOG.md` ha sido actualizado para incluir la versión `1.1.0` con las siguientes características:
+        *   `feat(release): implementar version 1.0.0`
+        *   `feat(release): implementar release 1.0.1`
+        *   `feat(email): enhance email address handling`
+        *   `feat(email): enhance email system and documentation`
+        *   `feat(docs): enhance project documentation and dependencies`
+
+*   **Ajustes en la Generación de PDF:**
+    *   Se han realizado modificaciones en `src/main/java/eterea/report/api/rest/service/facade/FacturaPdfService.java`.
+    *   Se ha ajustado la estructura de la tabla de 5 a 4 columnas y se ha eliminado la columna "Código" en la generación de facturas en PDF.
+
+**Commits Relevantes:**
+
+*   `9836bf2 - Daniel Quinteros, 25 hours ago : Merge pull request #29 from ETEREA-services/28-dependency-updates-and-email-service-improvements`
+*   `50ec164 - dqmdz, 27 hours ago : feat(release): implementar version 1.0.0`
+*   `eb615cc - Daniel Quinteros, 6 weeks ago : Merge pull request #27 from ETEREA-services/26-mejoras-en-documentación-y-sistema-de-correos---release-101`
+*   `2b354bc - dqmdz, 6 weeks ago : feat(release): implementar release 1.0.1`
+*   `5005872 - Daniel Quinteros, 3 months ago : Merge pull request #25 from ETEREA-services/24-enhance-email-system-with-specific-address-handling`
+
+
+---
+
 ## #29: feat(release): implementar version 1.0.0
 **Creado:** 2025-06-30T21:25:49+00:00
 **Cerrado:** 2025-06-30T21:26:33+00:00
